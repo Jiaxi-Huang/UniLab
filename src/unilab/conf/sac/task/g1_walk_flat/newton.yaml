@@ -1,6 +1,6 @@
 # @package _global_
 # Newton SAC owner for the in-process MuJoCo-family CUDA backend (newton 1.5.1,
-# mujoco-warp 3.11, warp 1.16). Keeps DENYLIST parity with the MuJoCo SAC
+# mujoco-warp 3.11, warp 1.17). Keeps DENYLIST parity with the MuJoCo SAC
 # owner. The owner declares explicit backend CUDA placement; multi-GPU training
 # overrides it from rank topology. The public Newton tensor mask reset does
 # not support randomization, so unsupported host reset terms are explicitly

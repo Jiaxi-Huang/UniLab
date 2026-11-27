@@ -1,5 +1,36 @@
 # Motrix Backend
 
+## MotrixSim GPU
+
+Use `--sim motrix_gpu` with the `motrix-gpu` extra to run MotrixSim physics and
+Manager tensors on the same NVIDIA CUDA device. The profile uses MotrixSim
+1.0.0 and Warp 1.17.0 on Linux x86_64.
+
+The current lock pins published UniSim 2.8.6. Until a UniSim release
+includes the adapter, check out the matching candidate as `../unisim`
+and install it in the same environment.
+
+```bash
+uv sync --locked --extra motrix-gpu
+uv pip install --no-deps -e ../unisim
+```
+
+Use `uv run --no-sync` to keep the candidate installed for these commands.
+
+```bash
+uv run --no-sync train --algo appo --task go2_joystick_flat --sim motrix_gpu
+uv run --no-sync train --algo sac --task g1_walk_flat --sim motrix_gpu
+uv run --no-sync train --algo flashsac --task g1_motion_tracking --sim motrix_gpu
+```
+
+The task owners define their per-world contact and constraint capacities. G1
+Walk uses eager selected reset to preserve its host curriculum updates.
+The other two owners enable CUDA graph autoreset. Set
+`env.autoreset_cuda_graph=false` to use eager selected reset when debugging.
+The G1 motion owner disables the unsupported body COM randomization. See
+the UniSim support matrix for engine capability boundaries.
+
+## MotrixSim CPU
 
 Motrix is an optional backend installed through the `motrix` extra, which
 delegates to `unisim-core[motrix]`: the runtime pin lives in UniSim's

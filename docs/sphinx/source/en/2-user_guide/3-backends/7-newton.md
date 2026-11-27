@@ -37,7 +37,7 @@ collector process binding is injection-based; UniLab injects
 ## Installation
 
 The Newton runtime is an optional extra, pinning Newton 1.5.1 with the
-MuJoCo-Warp 3.11 / Warp 1.16 line:
+MuJoCo-Warp 3.11 / Warp 1.17 line:
 
 ```bash
 # In a source checkout:
@@ -48,7 +48,7 @@ pip install "unilab[newton]"
 ```
 
 The extra pins `newton==1.5.1`, `mujoco-warp==3.11.0`, `mujoco==3.11.0`, and
-`warp-lang==1.16.0` exactly and includes the native ViewerGL dependencies
+`warp-lang==1.17.0` exactly and includes the native ViewerGL dependencies
 (`pyglet>=2.1.6,<3`, `imgui-bundle>=1.92.0`). The `mujoco` and `mjwarp` extras
 now use the MuJoCo 4.0.1 line, so their dependency resolver declarations are
 explicitly mutually exclusive with `newton`. Install Newton in a separate

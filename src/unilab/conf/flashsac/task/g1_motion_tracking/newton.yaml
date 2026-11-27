@@ -1,6 +1,6 @@
 # @package _global_
 # FlashSAC Newton owner for G1 WBT (in-process MuJoCo-family CUDA backend,
-# newton 1.5.1, mujoco-warp 3.11, warp 1.16). Keeps DENYLIST parity with the
+# newton 1.5.1, mujoco-warp 3.11, warp 1.17). Keeps DENYLIST parity with the
 # MuJoCo owner so cross-backend play transfers 1:1. Newton consumes the
 # MuJoCo-family scene directly: the timestep flows through the existing
 # base.yaml sim_dt -> ctrl_dt chain. Requires unisim-core>=1.5.1 for the motion

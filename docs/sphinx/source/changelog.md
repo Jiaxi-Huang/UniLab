@@ -15,6 +15,13 @@ PyPI 版本变更与未发布变更；发布日期采用 PyPI 上传日期。完
 
 ## Unreleased
 
+### Added / 新增
+
+- `motrix-gpu` enables CUDA-resident MotrixSim 1.0.0 physics and Manager
+  execution for Go2 APPO, G1 Walk SAC, and G1 Motion Tracking FlashSAC.
+  `motrix-gpu` 支持 Go2 APPO、G1 Walk SAC 和 G1 Motion Tracking FlashSAC
+  在 CUDA 上运行 MotrixSim 1.0.0 物理仿真及 Manager。
+
 ### Changed / 变更
 
 - The shared offline Viser playback primitives are no longer part of UniLab:

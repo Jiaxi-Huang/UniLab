@@ -34,7 +34,7 @@ Newton。
 ## 安装
 
 Newton 运行时是 optional extra，钉定 Newton 1.5.1 与
-MuJoCo-Warp 3.11 / Warp 1.16 系列：
+MuJoCo-Warp 3.11 / Warp 1.17 系列：
 
 ```bash
 # 源码 checkout：
@@ -45,7 +45,7 @@ pip install "unilab[newton]"
 ```
 
 该 extra 精确钉定 `newton==1.5.1`、`mujoco-warp==3.11.0`、
-`mujoco==3.11.0`、`warp-lang==1.16.0`，并包含原生 ViewerGL 依赖
+`mujoco==3.11.0`、`warp-lang==1.17.0`，并包含原生 ViewerGL 依赖
 （`pyglet>=2.1.6,<3`、`imgui-bundle>=1.92.0`）。`mujoco` 和 `mjwarp` extra
 现使用 MuJoCo 4.0.1 版本线，依赖解析声明与 `newton` 明确互斥。请在独立环境
 中安装 Newton，不要与 `mujoco` 或 `mjwarp` extra 组合安装。
